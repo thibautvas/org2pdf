@@ -19,9 +19,8 @@
           texPackages = pkgs.texlive.withPackages (
             ps: with ps; [
               scheme-basic
-              capt-of
-              ulem
-              wrapfig
+              beamer
+              booktabs
             ]
           );
 
@@ -33,10 +32,13 @@
             ];
             text = ''
               file="''${1:?usage: mkpdf FILE.org}"
-              emacs -Q --batch -l ox-latex \
-                --eval '(setq org-latex-pdf-process
-                             (list "pdflatex %f"))' \
-                --visit "$file" -f org-latex-export-to-pdf
+              emacs -Q --batch -l ox-beamer \
+                --eval '(setq org-latex-default-packages-alist
+                             (quote
+                              (("T1" "fontenc" t)
+                               ("" "graphicx" t)
+                               ("" "amsmath" t))))' \
+                --visit "$file" -f org-beamer-export-to-pdf
             '';
           };
 
