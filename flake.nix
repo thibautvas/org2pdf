@@ -20,6 +20,9 @@
             ps: with ps; [
               scheme-basic
               capt-of
+              enumitem
+              fontawesome
+              titlesec
               ulem
               wrapfig
             ]
