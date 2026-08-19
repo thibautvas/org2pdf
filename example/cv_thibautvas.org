@@ -1,0 +1,79 @@
+#+title: cv-thibautvas
+#+startup: content
+
+:latex_options:
+#+options: title:nil date:nil toc:nil
+#+latex_class: article
+#+latex_class_options: [10pt]
+#+latex_header: \pagestyle{empty}
+#+latex_header: \usepackage[left=1.5cm,top=0.5cm,right=1.5cm,bottom=0.2cm,nohead,nofoot]{geometry}
+#+latex_header: \usepackage{lmodern}
+#+latex_header: \usepackage{fontawesome}
+
+#+latex_header: \usepackage{titlesec}
+#+latex_header: \setcounter{secnumdepth}{3}
+#+latex_header: \titleformat{\section}{\Large\scshape}{}{0em}{}[\titlerule]
+#+latex_header: \titleformat{\subsection}{\large\bfseries}{}{0em}{}
+
+#+latex_header: \usepackage{enumitem}
+#+latex_header: \setlist[itemize,1]{leftmargin=*,label=,itemsep=0pt}
+#+latex_header: \setlist[itemize,2]{leftmargin=*,label=-,itemsep=0pt}
+
+#+latex_header: \hypersetup{pdfborderstyle={/S/U/W 1}, urlbordercolor={0 0 0}}
+
+#+macro: name @@latex:{\Huge $1}@@
+#+macro: sep @@latex:\hspace{0.2em}\large\textperiodcentered\hspace{0.2em}@@
+#+macro: time-range @@latex:{\mdseries - $1 \hfill $2}@@
+#+macro: icon-text @@latex:\fa$1{} $2@@
+#+macro: icon-link @@latex:\fa$1{}~\href{$2}{$3}@@
+:END:
+
+:contact_info:
+#+begin_center
+{{{name(thibautvas)}}}
+#+end_center
+
+#+begin_center
+{{{icon-text(Phone,+33 x xx xx xx xx)}}}
+{{{sep}}}
+{{{icon-link(Envelope,mailto:thibaut.vas@gmail.com,thibaut.vas@gmail.com)}}}
+{{{sep}}}
+{{{icon-text(Home, Barcelona\, Spain)}}}
+#+end_center
+
+#+begin_center
+{{{icon-link(LinkedinSquare,https://linkedin.com/in/xxxxxxx-xxxxxxx-xxxxxxx,LinkedIn)}}}
+{{{sep}}}
+{{{icon-link(Github,https://github.com/thibautvas,GitHub)}}}
+#+end_center
+:END:
+
+* Work Experience
+** Job title 1 {{{time-range(5 years,2021-2025)}}}
+- Item 1
+  - Desc 1.1
+  - Desc 1.2
+- Item 2
+- Item 3
+
+** Job title 2 {{{time-range(1 year,2020)}}}
+- Item 1
+- Item 2
+
+
+* Skills
+** Programming
+Programming language list
+
+** Languages
+Language list
+
+
+* Education
+** Degree title 1, University 1
+- Relevant Coursework
+- Projects
+
+** Degree title 2, University 2
+- Relevant Coursework
+- Projects

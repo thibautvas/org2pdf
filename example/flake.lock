@@ -1,0 +1,49 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1787001381,
+        "narHash": "sha256-Ue1Yo8gfHdD4TMtNewhA4tkSYeFqXThju0nCyJc3ALo=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "ec2d622de0773551768cf98f3fc50cbcc003b9c5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "org2pdf": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1787089881,
+        "narHash": "sha256-pQp1U/KEDfIV9jQvAC+CYQXdlbNw30J6xBtrv3G/EAI=",
+        "owner": "thibautvas",
+        "repo": "org2pdf",
+        "rev": "d2e25739dab54085250e70d2ab4aefc4db919160",
+        "type": "github"
+      },
+      "original": {
+        "owner": "thibautvas",
+        "ref": "cv",
+        "repo": "org2pdf",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "org2pdf": "org2pdf"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
